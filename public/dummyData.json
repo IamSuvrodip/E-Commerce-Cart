@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 1200,
+    "discountPrice": 999,
+    "quantity": 1,
+    "image": "./Wireless Headphones.webp",
+    "category": "Electronics",
+    "stock": 50,
+    "description": "High-fidelity wireless headphones with noise cancellation and a long battery life.",
+    "lastUpdated": "2025-09-10T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 8000,
+    "discountPrice": 6500,
+    "quantity": 1,
+    "image": "./Mechanical Keyboard.jpg",
+    "category": "Electronics",
+    "stock": 20,
+    "description": "A durable mechanical keyboard with customizable RGB lighting and tactile keys.",
+    "lastUpdated": "2025-09-10T09:45:00Z"
+  },
+  {
+    "id": 3,
+    "name": "Gaming Mouse",
+    "price": 2500,
+    "discountPrice": 2200,
+    "quantity": 1,
+    "image": "./Gaming Mouse.jpg",
+    "category": "Electronics",
+    "stock": 75,
+    "description": "An ergonomic gaming mouse with high DPI sensors and programmable buttons.",
+    "lastUpdated": "2025-09-10T09:30:00Z"
+  },
+  {
+    "id": 4,
+    "name": "Laptop Stand",
+    "price": 1500,
+    "discountPrice": null,
+    "quantity": 1,
+    "image": "./Laptop Stand.jpeg",
+    "category": "Accessories",
+    "stock": 100,
+    "description": "Adjustable aluminum laptop stand for better ergonomics and cooling.",
+    "lastUpdated": "2025-09-10T09:15:00Z"
+  },
+  {
+    "id": 5,
+    "name": "Webcam HD",
+    "price": 3500,
+    "discountPrice": 2999,
+    "quantity": 1,
+    "image": "./Webcam HD.webp",
+    "category": "Electronics",
+    "stock": 30,
+    "description": "Full HD webcam for video conferencing and streaming.",
+    "lastUpdated": "2025-09-10T09:00:00Z"
+  },
+  {
+    "id": 6,
+    "name": "Smartwatch",
+    "price": 9500,
+    "discountPrice": null,
+    "quantity": 1,
+    "image": "./Smartwatch.jpg",
+    "category": "Wearables",
+    "stock": 15,
+    "description": "A feature-rich smartwatch with fitness tracking and notifications.",
+    "lastUpdated": "2025-09-10T08:45:00Z"
+  },
+  {
+    "id": 7,
+    "name": "Portable Monitor",
+    "price": 15000,
+    "discountPrice": 12500,
+    "quantity": 1,
+    "image": "./Portable Monitor.webp",
+    "category": "Electronics",
+    "stock": 10,
+    "description": "A lightweight and portable monitor for dual-screen productivity on the go.",
+    "lastUpdated": "2025-09-10T08:30:00Z"
+  },
+  {
+    "id": 8,
+    "name": "USB-C Hub",
+    "price": 2000,
+    "discountPrice": null,
+    "quantity": 1,
+    "image": "./USB-C Hub.jpg",
+    "category": "Accessories",
+    "stock": 80,
+    "description": "A multi-port USB-C hub with HDMI, USB 3.0, and SD card readers.",
+    "lastUpdated": "2025-09-10T08:15:00Z"
+  },
+  {
+    "id": 9,
+    "name": "Noise Cancelling Earbuds",
+    "price": 7500,
+    "discountPrice": 6800,
+    "quantity": 1,
+    "image": "./Noise Cancelling Earbuds.webp",
+    "category": "Electronics",
+    "stock": 45,
+    "description": "Compact noise cancelling earbuds for immersive audio experience.",
+    "lastUpdated": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 10,
+    "name": "Ergonomic Office Chair",
+    "price": 20000,
+    "discountPrice": null,
+    "quantity": 1,
+    "image": "./Ergonomic Office Chair.jpg",
+    "category": "Furniture",
+    "stock": 12,
+    "description": "An ergonomic chair designed for maximum comfort during long work hours.",
+    "lastUpdated": "2025-09-10T07:45:00Z"
+  }
+]
